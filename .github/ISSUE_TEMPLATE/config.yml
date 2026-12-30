@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Documentation / 文档"
+    url: "https://wucl12.cn/BlockEditNew/"
+    about: "Official documentation and downloads / 官方文档与下载"
+  - name: "Food4Rhino page / Food4Rhino 主页"
+    url: "https://www.food4rhino.com/en/app/block-edit-new"
+    about: "Releases, reviews and discussion / 版本、评价与讨论"

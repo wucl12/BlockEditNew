@@ -1,0 +1,44 @@
+name: "💡 Feature request / 功能建议"
+description: "Suggest an improvement or a new command / 建议改进或新命令"
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please describe the problem you want solved, not only the solution.
+        请优先描述你想解决的问题，而不只是解决方案。
+  - type: textarea
+    id: problem
+    attributes:
+      label: "What problem are you facing? / 你遇到什么问题"
+      description: "Describe the workflow that is slow, awkward or impossible today."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Proposed solution / 建议方案"
+    validations:
+      required: false
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "Alternatives you considered / 你考虑过的替代方案"
+    validations:
+      required: false
+  - type: dropdown
+    id: scope
+    attributes:
+      label: "Area / 涉及范围"
+      multiple: true
+      options:
+        - "Block editing / 图块编辑"
+        - "Group editing / 组编辑"
+        - "Button menu / 按钮菜单"
+        - "Settings / 设置"
+        - "Auxiliary command / 辅助命令"
+        - "OrangePetals utility / OrangePetals 工具"
+        - "Other / 其他"
+    validations:
+      required: false
