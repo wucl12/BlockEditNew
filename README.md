@@ -5,7 +5,7 @@
 **English** | [简体中文](README.zh-CN.md)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Rhino 7 | 8](https://img.shields.io/badge/Rhino-7%20%7C%208-2f9e44.svg)](#requirements)
+[![Rhino 6.25+ | 7 | 8](https://img.shields.io/badge/Rhino-6.25%2B%20%7C%207%20%7C%208-2f9e44.svg)](#requirements)
 [![Windows | macOS](https://img.shields.io/badge/platform-Windows%20%7C%20macOS-lightgrey.svg)](#requirements)
 
 [Official website](https://wucl12.cn/BlockEditNew/) · [Food4Rhino](https://www.food4rhino.com/en/app/block-edit-new) · [Issues](https://github.com/wucl12/BlockEditNew/issues) · [Documentation](docs/README.md)
@@ -37,6 +37,7 @@ Developed and maintained by [wucl12](https://github.com/wucl12).
 
 ## Requirements
 
+- Rhino 6.25+ on Windows.
 - Rhino 7 or Rhino 8 on Windows or macOS.
 - Rhino 8.20 and later adds native compatibility and Package Manager installation.
 
@@ -46,7 +47,7 @@ Developed and maintained by [wucl12](https://github.com/wucl12).
 
 Install or update BlockEditNew through Rhino's Package Manager (`PackageManager`). This is the simplest way to get updates and avoid manual file management.
 
-### Manual installation (Rhino 7, or Rhino 8 without Package Manager)
+### Manual installation (Rhino 6.25+, Rhino 7, or Rhino 8 without Package Manager)
 
 1. Download the latest `BlockEditNew.rhp` from [GitHub Releases](https://github.com/wucl12/BlockEditNew/releases/latest).
 2. Place it in a permanent folder. On Windows, if the file is blocked, open its **Properties** and select **Unblock**.

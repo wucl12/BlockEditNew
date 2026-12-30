@@ -5,7 +5,7 @@
 [English](README.md) | **简体中文**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Rhino 7 | 8](https://img.shields.io/badge/Rhino-7%20%7C%208-2f9e44.svg)](#环境要求)
+[![Rhino 6.25+ | 7 | 8](https://img.shields.io/badge/Rhino-6.25%2B%20%7C%207%20%7C%208-2f9e44.svg)](#环境要求)
 [![Windows | macOS](https://img.shields.io/badge/platform-Windows%20%7C%20macOS-lightgrey.svg)](#环境要求)
 
 [官网](https://wucl12.cn/BlockEditNew/) · [Food4Rhino](https://www.food4rhino.com/en/app/block-edit-new) · [问题反馈](https://github.com/wucl12/BlockEditNew/issues) · [文档](docs/README.md)
@@ -37,6 +37,7 @@ BlockEditNew 是一款免费、开源的 Rhino 插件，为图块和组提供了
 
 ## 环境要求
 
+- Rhino 6.25+（Windows）。
 - Rhino 7 或 Rhino 8（Windows / macOS）。
 - Rhino 8.20 及以上版本提供原生兼容支持，并可通过 Package Manager 安装。
 
@@ -46,7 +47,7 @@ BlockEditNew 是一款免费、开源的 Rhino 插件，为图块和组提供了
 
 在 Rhino 中运行 `PackageManager`，通过 Rhino 的 Package Manager 安装或更新 BlockEditNew。这是最简单的方式，后续更新与卸载也可由 Rhino 管理。
 
-### 手动安装（Rhino 7，或未使用 Package Manager 的 Rhino 8）
+### 手动安装（Rhino 6.25+、Rhino 7，或未使用 Package Manager 的 Rhino 8）
 
 1. 从 [GitHub Releases](https://github.com/wucl12/BlockEditNew/releases/latest) 下载最新的 `BlockEditNew.rhp`。
 2. 将文件放到一个固定文件夹。Windows 上如果文件被系统锁定，请右键文件，打开 **属性**，勾选 **解除锁定**。
