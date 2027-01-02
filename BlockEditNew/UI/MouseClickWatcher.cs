@@ -88,9 +88,11 @@ namespace BlockEditNew.UI
         /// 2. 保存分支要求当前视口没有选中任何可见普通物体（NoSelect），因此“双击空白”不会误伤选中物体；
         /// 3. 图纸空间主视口内拒绝双击保存（键盘输入会被页面视图占用），编辑空间与视口类型不一致时，提示保存行为；
         /// 4. 无论保存还是进入组编辑都会按需设置 e.Cancel，避免 Rhino 再触发自己的双击行为（如打开属性面板）。
+        /// 5. 所有插件的鼠标回调共用同一个 e，后写入的 Cancel 生效；若其他插件已把 e.Cancel 置为 true，说明这次双击已被处理，此处直接返回，不保存、不进入组编辑，也不改写 Cancel。
         /// </remarks>
         protected override void OnMouseDoubleClick(MouseCallbackEventArgs e)
         {
+            if (e.Cancel) return; // 其他插件已处理这次双击
             if (e.MouseButton == MouseButton.Left && !e.CtrlKeyDown && !e.ShiftKeyDown && allowDoubleClick_NotClickOnButtons)
             {
                 bool disableDoubleClickToSave = SettingsManager.Get(CustomSettings.Disable_Save_with_DoubleClick);
