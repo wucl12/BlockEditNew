@@ -23,6 +23,10 @@ This file records user-visible changes and uses date versions (`yyyy.MM.dd.HHmm`
 - 版本检查请求不带任何标识、Cookie 或请求体；公告为全局单条，不统计阅读次数。
 - Version-check requests carry no identifier, Cookie or request body; the notice is a single global message with no read counting.
 
+### Fixed
+- 双击时尊重其他插件：若其他插件已处理这次双击（`e.Cancel = true`），BlockEditNew 不再打开图块/组，也不再保存退出。
+- Double-clicks now respect other plug-ins: when another plug-in has already handled the double-click (`e.Cancel = true`), BlockEditNew no longer opens the block/group or saves and exits.
+
 ---
 
 ## 如何维护 / How to maintain
